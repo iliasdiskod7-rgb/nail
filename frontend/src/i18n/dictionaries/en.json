@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "title": "Lila Nails · Manicure, pedicure & nail art in Thessaloniki",
+    "description": "Manicure, pedicure, gel polish, gel and nail art in central Thessaloniki. Book in seconds."
+  },
+  "nav": {
+    "skipToContent": "Skip to content",
+    "main": "Main navigation",
+    "services": "Services",
+    "gallery": "Gallery",
+    "studio": "The studio",
+    "contact": "Contact",
+    "book": "Book",
+    "bookLong": "Book an appointment",
+    "call": "Call",
+    "language": "Ελληνικά",
+    "languageHref": "/"
+  },
+  "hero": {
+    "titleA": "Small works of art,",
+    "titleB": "at your fingertips.",
+    "lead": "Manicure, pedicure and nail art with an eye for detail, in central Thessaloniki. Come for an hour that's just for you.",
+    "prices": "See prices",
+    "rating": "from {count} reviews"
+  },
+  "services": {
+    "title": "Our menu",
+    "lead": "Indicative prices. The final price depends on length and design.",
+    "from": "from",
+    "minutes": "min",
+    "all": "All services & prices"
+  },
+  "gallery": {
+    "title": "From our table",
+    "lead": "Every set starts with an idea: yours or ours.",
+    "follow": "Follow us"
+  },
+  "studio": {
+    "title": "A studio that respects your nails",
+    "body": "We work with sterilised tools, gentle removals and products that are kind to the natural nail. We take the time it needs, so the result lasts and looks like you.",
+    "points": ["Tools sterilised for every appointment", "Gentle removal, no drilling into the nail", "Unhurried appointments"]
+  },
+  "offer": {
+    "label": "Offer"
+  },
+  "reviews": {
+    "title": "What our clients say",
+    "google": "Google rating"
+  },
+  "visit": {
+    "title": "Come and see us",
+    "lead": "Book with a phone call or an Instagram message. Online booking is coming soon.",
+    "hours": "Opening hours",
+    "closed": "Closed",
+    "address": "Address",
+    "directions": "Directions on the map",
+    "message": "Message on Instagram"
+  },
+  "footer": {
+    "privacy": "Privacy policy",
+    "cookies": "Cookie policy",
+    "photos": "Photos: Unsplash"
+  }
+}
